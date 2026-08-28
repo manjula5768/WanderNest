@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | WanderNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="css/destinations.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="css/responsive.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-earth-asia"></i> WanderNest
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="destinations.html" class="active">Destinations</a></li>
+
+<li><a href="packages.html">Packages</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="destination-banner" style="height:45vh;">
+
+<div class="hero-content">
+
+<h1>Top Travel Destinations</h1>
+
+<p>Choose your next unforgettable journey.</p>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search">
+
+<h2>Search Destination</h2>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search destination...">
+
+</section>
+
+<!-- Destination Cards -->
+
+<section class="destinations">
+
+<div class="card-container" id="destinationContainer">
+
+<div class="card">
+
+<img src="images/ooty.jpg">
+
+<div class="card-content">
+
+<h3>Ooty</h3>
+
+<p>Beautiful hill station with tea estates and cool climate.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/goa.jpg">
+
+<div class="card-content">
+
+<h3>Goa</h3>
+
+<p>Famous for beaches, nightlife and water sports.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/munnar.jpg">
+
+<div class="card-content">
+
+<h3>Munnar</h3>
+
+<p>Green tea plantations and misty mountains.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/kodaikanal.jpg">
+
+<div class="card-content">
+
+<h3>Kodaikanal</h3>
+
+<p>Enjoy lakes, forests and pleasant weather.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/manali.jpg">
+
+<div class="card-content">
+
+<h3>Manali</h3>
+
+<p>Snowy mountains and adventure activities.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/jaipur.jpg">
+
+<div class="card-content">
+
+<h3>Jaipur</h3>
+
+<p>Explore forts, palaces and royal heritage.</p>
+
+<span>⭐⭐⭐⭐⭐</span>
+
+<br><br>
+
+<button class="btn">View Details</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>WanderNest</h3>
+
+<p>Explore More • Travel More • Live More</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-twitter"></i>
+
+<i class="fab fa-linkedin"></i>
+
+</div>
+
+<p>© 2026 WanderNest. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const searchInput=document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup",function(){
+
+let filter=this.value.toLowerCase();
+
+let cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+let title=card.querySelector("h3").textContent.toLowerCase();
+
+if(title.includes(filter))
+card.style.display="block";
+else
+card.style.display="none";
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

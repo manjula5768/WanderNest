@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | WanderNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="css/contact.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="css/responsive.css">
+</head>
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-earth-asia"></i> WanderNest
+</div>
+
+<nav>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="destinations.html">Destinations</a></li>
+
+<li><a href="packages.html">Packages</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html" class="active">Contact</a></li>
+
+</ul>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="contact-banner" style="height:45vh;">
+
+<div class="hero-content">
+
+<h1>Contact Us</h1>
+
+<p>We'd love to help you plan your next adventure.</p>
+
+</div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section class="features">
+
+<h2>Get In Touch</h2>
+
+<div class="feature-box">
+
+<div>
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h3>Address</h3>
+
+<p>
+WanderNest Travels<br>
+MG Road,<br>
+Bengaluru, Karnataka
+</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-phone"></i>
+
+<h3>Phone</h3>
+
+<p>
++91 8300680737</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-envelope"></i>
+
+<h3>Email</h3>
+
+<p>
+info@wandernest.com
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact Form -->
+
+<section class="destinations">
+
+<h2>Send Us a Message</h2>
+
+<div style="max-width:700px;margin:auto;">
+
+<form id="contactForm">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required
+style="width:100%;padding:15px;margin-bottom:20px;border:1px solid #ccc;border-radius:8px;">
+
+<input
+type="email"
+id="email"
+placeholder="Your Email"
+required
+style="width:100%;padding:15px;margin-bottom:20px;border:1px solid #ccc;border-radius:8px;">
+
+<input
+type="text"
+id="subject"
+placeholder="Subject"
+required
+style="width:100%;padding:15px;margin-bottom:20px;border:1px solid #ccc;border-radius:8px;">
+
+<textarea
+id="message"
+rows="6"
+placeholder="Write your message..."
+required
+style="width:100%;padding:15px;margin-bottom:20px;border:1px solid #ccc;border-radius:8px;"></textarea>
+
+<button
+type="submit"
+class="btn"
+style="border:none;cursor:pointer;">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- Google Map -->
+
+<section class="testimonial">
+
+<h2>Our Location</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Bengaluru&output=embed"
+width="100%"
+height="350"
+style="border:0;border-radius:10px;"
+loading="lazy">
+</iframe>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>WanderNest</h3>
+
+<p>Explore More • Travel More • Live More</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-linkedin"></i>
+
+</div>
+
+<p>© 2026 WanderNest. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your message has been sent successfully.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

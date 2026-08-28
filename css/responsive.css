@@ -1,0 +1,250 @@
+/* =========================================
+   RESPONSIVE DESIGN
+=========================================*/
+
+/* Laptop (1024px) */
+@media (max-width:1024px){
+
+header{
+    padding:18px 5%;
+}
+
+.hero h1,
+.about-banner h1,
+.contact-banner h1,
+.destination-banner h1,
+.package-banner h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.about-container,
+.contact-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.about-image,
+.contact-image{
+    order:-1;
+}
+
+.destination-grid,
+.package-grid,
+.team-grid,
+.contact-grid,
+.stats-grid,
+.feature-box,
+.choose-grid,
+.mv-grid,
+.include-grid,
+.steps{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Tablet (768px) */
+
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo{
+    margin-bottom:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+nav ul li{
+    margin:12px 0;
+}
+
+.hero,
+.about-banner,
+.contact-banner,
+.destination-banner,
+.package-banner{
+    height:60vh;
+    padding:20px;
+}
+
+.hero h1,
+.about-banner h1,
+.contact-banner h1,
+.destination-banner h1,
+.package-banner h1{
+    font-size:34px;
+}
+
+.hero p,
+.about-banner p,
+.contact-banner p,
+.destination-banner p,
+.package-banner p{
+    font-size:16px;
+}
+
+.destination-grid,
+.package-grid,
+.team-grid,
+.contact-grid,
+.stats-grid,
+.feature-box,
+.choose-grid,
+.mv-grid,
+.include-grid,
+.steps{
+    grid-template-columns:1fr;
+}
+
+.search input,
+.search-section input{
+    width:100%;
+}
+
+.contact-form{
+    padding:30px;
+}
+
+.card img,
+.package-box img,
+.team-card img,
+.destination-card img{
+    height:220px;
+}
+
+footer{
+    text-align:center;
+}
+
+.social,
+.social-icons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+}
+
+/* Mobile (576px) */
+
+@media (max-width:576px){
+
+.hero,
+.about-banner,
+.contact-banner,
+.destination-banner,
+.package-banner{
+    height:50vh;
+}
+
+.hero h1,
+.about-banner h1,
+.contact-banner h1,
+.destination-banner h1,
+.package-banner h1{
+    font-size:28px;
+}
+
+.hero p,
+.about-banner p,
+.contact-banner p,
+.destination-banner p,
+.package-banner p{
+    font-size:15px;
+}
+
+.btn,
+.book-btn,
+.contact-form button,
+.view-btn{
+    width:100%;
+    text-align:center;
+}
+
+.package-price{
+    font-size:24px;
+}
+
+.stat-card h3{
+    font-size:32px;
+}
+
+.feature-box div,
+.choose-card,
+.mv-card,
+.contact-card,
+.team-card,
+.package-box,
+.destination-card{
+    margin-bottom:20px;
+}
+
+.hours-box{
+    padding:20px;
+}
+
+.hours-box p{
+    flex-direction:column;
+    text-align:center;
+    gap:5px;
+}
+
+.social-icons a{
+    width:50px;
+    height:50px;
+    font-size:20px;
+}
+
+}
+
+/* Extra Small Devices */
+
+@media (max-width:400px){
+
+.logo{
+    font-size:22px;
+}
+
+.hero h1,
+.about-banner h1,
+.contact-banner h1,
+.destination-banner h1,
+.package-banner h1{
+    font-size:24px;
+}
+
+.hero p,
+.about-banner p,
+.contact-banner p,
+.destination-banner p,
+.package-banner p{
+    font-size:14px;
+}
+
+.package-price{
+    font-size:22px;
+}
+
+.contact-form{
+    padding:20px;
+}
+
+.card img,
+.package-box img,
+.destination-card img,
+.team-card img{
+    height:180px;
+}
+
+}
